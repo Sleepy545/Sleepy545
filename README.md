@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Desire for the fruits of work must never be your motive in working." – Bhagavad Gita
+> "When you want to be honored by others, you learn to honor them first." – Sathya Sai Baba
 <!-- QUOTE_END -->
