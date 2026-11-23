@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "When you want to be honored by others, you learn to honor them first." – Sathya Sai Baba
+> "The only way round is through." – Robert Frost
 <!-- QUOTE_END -->
