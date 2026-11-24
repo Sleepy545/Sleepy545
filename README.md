@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "The only way round is through." – Robert Frost
+> "Life is growth. If we stop growing, technically and spiritually, we are as good as dead." – Morihei Ueshiba
 <!-- QUOTE_END -->
