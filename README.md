@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Life is growth. If we stop growing, technically and spiritually, we are as good as dead." – Morihei Ueshiba
+> "Teachers open the door. You enter by yourself." – Chinese Proverb
 <!-- QUOTE_END -->
