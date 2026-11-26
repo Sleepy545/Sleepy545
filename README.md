@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Teachers open the door. You enter by yourself." – Chinese Proverb
+> "Age is a very high price to pay for maturity." – William James
 <!-- QUOTE_END -->
