@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Age is a very high price to pay for maturity." – William James
+> "Only he who has no use for the empire is fit to be entrusted with it." – Zhuangzi
 <!-- QUOTE_END -->
