@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Only he who has no use for the empire is fit to be entrusted with it." – Zhuangzi
+> "Everything you've ever wanted is on the other side of fear." – Brian Tracy
 <!-- QUOTE_END -->
