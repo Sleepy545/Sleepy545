@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Everything you've ever wanted is on the other side of fear." – Brian Tracy
+> "You are what you do, not what you say you'll do." – Carl Jung
 <!-- QUOTE_END -->
