@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "You are what you do, not what you say you'll do." – Carl Jung
+> "What we learn from history is that people don't learn from history." – Warren Buffett
 <!-- QUOTE_END -->
