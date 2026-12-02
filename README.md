@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Be Brave and Take Risks: You need to have faith in yourself. Be brave and take risks. You don't have to have it all figured out to move forward." – Roy T. Bennett
+> "To the mind that is still, the whole universe surrenders." – Lao Tzu
 <!-- QUOTE_END -->
