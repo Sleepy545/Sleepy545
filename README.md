@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "To the mind that is still, the whole universe surrenders." – Lao Tzu
+> "Champions keep playing until they get it right." – Billie Jean King
 <!-- QUOTE_END -->
