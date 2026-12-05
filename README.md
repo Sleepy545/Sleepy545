@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Champions keep playing until they get it right." – Billie Jean King
+> "Our view of the world is truly shaped by what we decide to hear." – William James
 <!-- QUOTE_END -->
