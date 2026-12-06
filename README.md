@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Our view of the world is truly shaped by what we decide to hear." – William James
+> "It's necessary to get the losers out of your life if you want to live your dream." – Les Brown
 <!-- QUOTE_END -->
