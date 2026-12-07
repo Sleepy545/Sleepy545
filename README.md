@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "It's necessary to get the losers out of your life if you want to live your dream." – Les Brown
+> "You can discover what your enemy fears most by observing the means he uses to frighten you." – Eric Hoffer
 <!-- QUOTE_END -->
