@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "You can discover what your enemy fears most by observing the means he uses to frighten you." – Eric Hoffer
+> "Get busy living, or get busy dying." – Stephen King
 <!-- QUOTE_END -->
