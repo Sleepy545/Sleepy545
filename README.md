@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Get busy living, or get busy dying." – Stephen King
+> "Your visions will become clear only when you can look into your own heart. Who looks outside, dreams; who looks inside, awakes." – Carl Jung
 <!-- QUOTE_END -->
