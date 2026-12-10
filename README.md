@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Your visions will become clear only when you can look into your own heart. Who looks outside, dreams; who looks inside, awakes." – Carl Jung
+> "A poet should be so crafty with words that he is envied even for his pains." – Criss Jami
 <!-- QUOTE_END -->
