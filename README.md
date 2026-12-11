@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "A poet should be so crafty with words that he is envied even for his pains." – Criss Jami
+> "Surround yourself with only people who are going to lift you higher." – Oprah Winfrey
 <!-- QUOTE_END -->
