@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Surround yourself with only people who are going to lift you higher." – Oprah Winfrey
+> "To earn more you must learn more." – Brian Tracy
 <!-- QUOTE_END -->
