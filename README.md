@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "To earn more you must learn more." – Brian Tracy
+> "If you are depressed, you are living in the past. If you are anxious, you are living in the future. if you are at peace, you are living in the present." – Lao Tzu
 <!-- QUOTE_END -->
