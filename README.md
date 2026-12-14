@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "If you are depressed, you are living in the past. If you are anxious, you are living in the future. if you are at peace, you are living in the present." – Lao Tzu
+> "Be content with what you have, rejoice in the way things are. When you realize there is nothing lacking, the whole world belongs to you." – Lao Tzu
 <!-- QUOTE_END -->
