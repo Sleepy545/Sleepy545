@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Be content with what you have, rejoice in the way things are. When you realize there is nothing lacking, the whole world belongs to you." – Lao Tzu
+> "If the grass is greener on the other side, maybe that's because you're not taking good care of your grass." – Unknown
 <!-- QUOTE_END -->
