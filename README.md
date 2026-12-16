@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "If the grass is greener on the other side, maybe that's because you're not taking good care of your grass." – Unknown
+> "A good character is the best tombstone. Carve your name on hearts, not on marble." – Charles Spurgeon
 <!-- QUOTE_END -->
