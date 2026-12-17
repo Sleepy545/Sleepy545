@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "A good character is the best tombstone. Carve your name on hearts, not on marble." – Charles Spurgeon
+> "Big people don't make people feel small." – Robin Sharma
 <!-- QUOTE_END -->
