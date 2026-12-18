@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Big people don't make people feel small." – Robin Sharma
+> "The people who are most successful are those who are doing what they love." – Warren Buffett
 <!-- QUOTE_END -->
