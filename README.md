@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "The people who are most successful are those who are doing what they love." – Warren Buffett
+> "No one returns from a long journey the same person they were before." – Zen Proverb
 <!-- QUOTE_END -->
