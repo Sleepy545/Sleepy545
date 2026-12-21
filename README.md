@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "I didn't get there by wishing for it or hoping for it, but by working for it." – Estee Lauder
+> "Talk does not cook rice." – Chinese Proverb
 <!-- QUOTE_END -->
