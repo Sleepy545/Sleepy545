@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Talk does not cook rice." – Chinese Proverb
+> "I am thankful to all who said no to me. It is because of them that I'm doing it myself." – Albert Einstein
 <!-- QUOTE_END -->
