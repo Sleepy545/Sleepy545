@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "I am thankful to all who said no to me. It is because of them that I'm doing it myself." – Albert Einstein
+> "As you love yourself, life loves you back." – Kamal Ravikant
 <!-- QUOTE_END -->
