@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "As you love yourself, life loves you back." – Kamal Ravikant
+> "When you are tough on yourself, life is going to be infinitely easier on you." – Zig Ziglar
 <!-- QUOTE_END -->
