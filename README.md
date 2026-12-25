@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "When you are tough on yourself, life is going to be infinitely easier on you." – Zig Ziglar
+> "To earn more you must learn more." – Brian Tracy
 <!-- QUOTE_END -->
