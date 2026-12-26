@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "To earn more you must learn more." – Brian Tracy
+> "Happiness can be found, even in the darkest of times, if one only remembers to turn on the light." – Albus Dumbledore
 <!-- QUOTE_END -->
