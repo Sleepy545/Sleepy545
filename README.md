@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Happiness can be found, even in the darkest of times, if one only remembers to turn on the light." – Albus Dumbledore
+> "The pursuit of mastery bears gifts." – Gary Keller
 <!-- QUOTE_END -->
