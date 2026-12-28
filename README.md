@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "The pursuit of mastery bears gifts." – Gary Keller
+> "If you set your goals ridiculously high and its a failure, you will fail above everyone elses success." – James Cameron
 <!-- QUOTE_END -->
