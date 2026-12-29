@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "If you set your goals ridiculously high and its a failure, you will fail above everyone elses success." – James Cameron
+> "The river that flows in you also flows in me." – Kabir
 <!-- QUOTE_END -->
