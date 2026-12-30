@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "The river that flows in you also flows in me." – Kabir
+> "Be as fluid as water, do not give your enemies anything solid to attack." – Robert Greene
 <!-- QUOTE_END -->
