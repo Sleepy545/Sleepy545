@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "Be as fluid as water, do not give your enemies anything solid to attack." – Robert Greene
+> "A thing constructed can only be loved after it is constructed; but a thing created is loved before it exists." – Charles Dickens
 <!-- QUOTE_END -->
