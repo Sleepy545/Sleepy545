@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "A thing constructed can only be loved after it is constructed; but a thing created is loved before it exists." – Charles Dickens
+> "A good stance and posture reflect a proper state of mind." – Morihei Ueshiba
 <!-- QUOTE_END -->
