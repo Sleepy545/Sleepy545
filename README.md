@@ -14,5 +14,5 @@ echo "Building, breaking, and securing networks & systems."
 
 ### 💡 Daily Tech Quote
 <!-- QUOTE_START -->
-> "A good stance and posture reflect a proper state of mind." – Morihei Ueshiba
+> "To arrive at the simplest truth requires years of contemplation." – Isaac Newton
 <!-- QUOTE_END -->
